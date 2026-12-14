@@ -1,0 +1,656 @@
+@media (min-width: 1201px) {
+    .project-card-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+.hero-model.hero-model-loading {
+    opacity: 0;
+}
+
+.hero-model-ready {
+    opacity: 1;
+}
+
+@media (max-width: 1200px) {
+    .page-content {
+        padding-top: 7.5rem;
+        padding-bottom: 4.5rem;
+    }
+
+    .page-title {
+        font-size: clamp(3.25rem, 7vw, 4.5rem);
+        line-height: 1.05;
+    }
+
+    .project-card-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .about-page-content {
+        padding-top: 9rem;
+        padding-bottom: 4rem;
+    }
+
+    .about-intro {
+        display: grid;
+        grid-template-columns: minmax(0, 1.15fr) minmax(18rem, 0.85fr);
+        align-items: center;
+        gap: clamp(2rem, 5vw, 4rem);
+    }
+
+    .about-intro-copy {
+        width: auto;
+        margin-block: 3rem;
+    }
+
+    .about-showcase {
+        display: flex;
+        justify-content: center;
+        min-width: 0;
+    }
+
+    .about-showcase-art {
+        transform: rotate(8deg);
+    }
+
+    .project-showcase-card {
+        width: min(25rem, 100%);
+    }
+
+    .about-title {
+        font-size: clamp(3.25rem, 6.5vw, 4.5rem);
+        line-height: 1.05;
+    }
+
+    .about-section-title {
+        font-size: clamp(2.75rem, 5.5vw, 4rem);
+        line-height: 1.1;
+    }
+
+    .about-process,
+    .about-three-d {
+        width: min(100%, 56rem);
+        margin: 4.5rem auto;
+    }
+
+    .about-body {
+        font-size: 1.05rem;
+        line-height: 1.75;
+    }
+
+    .about-process-steps {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0 1.5rem;
+    }
+
+    .about-process-images {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: clamp(1rem, 3vw, 2rem);
+    }
+
+    .about-process-image {
+        width: auto;
+        min-width: 0;
+    }
+
+    .home-hero {
+        min-height: min(100svh, 62rem);
+    }
+
+    .hero-inner {
+        padding-top: 10rem;
+    }
+
+    .hero-title-grid {
+        display: grid;
+        width: 100%;
+        max-width: 68rem;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0.5rem;
+    }
+
+    .hero-title-frontend {
+        margin-right: 0;
+        font-size: clamp(5rem, 11vw, 8rem);
+        line-height: 0.95;
+    }
+
+    .hero-title-uiux {
+        justify-self: end;
+        margin-left: 0;
+        font-size: clamp(4.5rem, 10vw, 7.5rem);
+        line-height: 0.95;
+    }
+
+    .hero-model {
+        top: 8%;
+        left: 50%;
+        width: min(58vw, 36rem);
+        min-width: 0;
+        height: 90%;
+        opacity: 0.75;
+    }
+
+    .hero-model-ready {
+        opacity: 0.75;
+    }
+
+    .plugin-section-inner {
+        padding-block: 6rem;
+    }
+
+    .plugin-content {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(20rem, 0.9fr);
+        align-items: center;
+        gap: clamp(2rem, 5vw, 4rem);
+    }
+
+    .plugin-slogan {
+        width: auto;
+        min-width: 0;
+    }
+
+    .plugin-word {
+        font-size: clamp(3.75rem, 7.5vw, 6.25rem);
+        line-height: 1.05;
+    }
+
+    .plugin-word-offset-1 {
+        margin-left: clamp(1rem, 5vw, 3.75rem);
+    }
+
+    .plugin-word-offset-2 {
+        margin-left: clamp(1.25rem, 6vw, 4.5rem);
+    }
+
+    .plugin-art {
+        width: 100%;
+        margin-top: 0;
+        padding-block: clamp(5rem, 10vw, 8rem);
+        border-radius: 1.5rem;
+    }
+
+    .plugin-art span {
+        font-size: clamp(3.75rem, 8vw, 6.25rem);
+    }
+
+    .stack-container > div {
+        padding-block: 4.5rem;
+    }
+
+    .stack-container h2 {
+        margin-bottom: 3rem;
+        font-size: 2.75rem;
+    }
+
+    .site-footer-inner {
+        padding-block: 4rem;
+    }
+
+    .site-footer-nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 0.5rem;
+    }
+
+    .site-footer-nav a {
+        margin-inline: 0.75rem;
+    }
+
+    .not-found-content {
+        position: relative;
+        display: grid;
+        width: 100%;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .not-found-content > .relative {
+        position: absolute;
+        inset: 0;
+        grid-column: 1 / -1;
+    }
+
+    .not-found-model {
+        top: 50%;
+        left: 50%;
+        width: min(88vw, 56rem);
+        height: min(75vh, 35rem);
+    }
+
+    .not-found-code {
+        grid-column: 1;
+        padding-left: 0;
+        font-size: clamp(12rem, 25vw, 19rem);
+        line-height: 1;
+    }
+
+    .not-found-message {
+        z-index: 1;
+        grid-column: 2;
+    }
+}
+
+@media (max-width: 750px) {
+    .site-header {
+        padding-inline: 0.75rem;
+    }
+
+    .site-header-inner {
+        padding-block: 0.75rem;
+    }
+
+    .site-header-bar > button img {
+        width: 2.75rem;
+        height: 2.75rem;
+    }
+
+    .site-logo {
+        width: 2.75rem;
+        height: 2.75rem;
+    }
+
+    .site-logo p {
+        font-size: 1.5rem;
+    }
+
+    .left-settings-panel {
+        width: min(18rem, calc(100vw - 1.5rem));
+    }
+
+    .right-navigation-panel {
+        width: min(18rem, calc(100vw - 1.5rem));
+    }
+
+    .page-content {
+        padding-top: 6.5rem;
+        padding-bottom: 3.5rem;
+    }
+
+    .page-title {
+        margin-block: 1.25rem;
+        font-size: clamp(2.75rem, 8vw, 3.75rem);
+    }
+
+    .project-card-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1rem;
+    }
+
+    .project-card-grid article {
+        width: 100%;
+        max-width: 42rem;
+        justify-self: center;
+    }
+
+    .project-card-grid article > div:last-child {
+        padding: 1rem;
+    }
+
+    .about-page-content {
+        padding-top: 7rem;
+        padding-bottom: 2rem;
+    }
+
+    .about-intro {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1rem;
+    }
+
+    .about-intro-copy {
+        margin-block: 2rem 1rem;
+    }
+
+    .about-title {
+        margin-block: 1rem;
+        font-size: clamp(2.75rem, 8vw, 3.75rem);
+    }
+
+    .about-section-title {
+        margin-block: 2rem 1.25rem;
+        font-size: clamp(2.35rem, 7vw, 3.25rem);
+    }
+
+    .about-body {
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+
+    .about-showcase-art {
+        transform: rotate(4deg);
+    }
+
+    .about-process,
+    .about-three-d {
+        margin-block: 3rem;
+    }
+
+    .about-process-steps {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0;
+    }
+
+    .about-process-images {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .about-process-image {
+        max-width: 100%;
+    }
+
+    .home-hero {
+        min-height: 85svh;
+    }
+
+    .hero-inner {
+        padding-top: 9rem;
+    }
+
+    .hero-title-frontend {
+        font-size: clamp(3.75rem, 12vw, 5.75rem);
+    }
+
+    .hero-title-uiux {
+        font-size: clamp(3.5rem, 11vw, 5.25rem);
+    }
+
+    .hero-model {
+        top: 25%;
+        width: min(85vw, 34rem);
+        height: 65%;
+        opacity: 0.4;
+    }
+
+    .hero-model-ready {
+        opacity: 0.4;
+    }
+
+    .plugin-section-inner {
+        padding-block: 4.5rem;
+    }
+
+    .plugin-content {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 2.5rem;
+    }
+
+    .plugin-slogan {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.25rem 1rem;
+    }
+
+    .plugin-word {
+        font-size: clamp(2.75rem, 8vw, 4rem);
+        line-height: 1.05;
+    }
+
+    .plugin-word-offset-1,
+    .plugin-word-offset-2 {
+        margin-left: 0;
+    }
+
+    .plugin-word:nth-child(even) {
+        justify-self: end;
+    }
+
+    .plugin-art {
+        min-height: 14rem;
+        padding-block: 3rem;
+    }
+
+    .plugin-art span {
+        font-size: clamp(3.5rem, 12vw, 5rem);
+    }
+
+    .stack-container > div {
+        padding-block: 3.5rem;
+    }
+
+    .stack-container h2 {
+        margin-bottom: 2rem;
+        font-size: 2.25rem;
+    }
+
+    .site-footer-inner {
+        padding-block: 2.5rem;
+    }
+
+    .site-footer-content {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .site-footer-brand {
+        font-size: 1.75rem;
+    }
+
+    .site-footer-nav {
+        justify-content: flex-start;
+        gap: 0.75rem 1rem;
+    }
+
+    .site-footer-nav a {
+        margin: 0;
+    }
+
+    .not-found-page {
+        padding-block: 6rem 3rem;
+    }
+
+    .not-found-content {
+        min-height: 70svh;
+        grid-template-columns: minmax(0, 1fr);
+        align-content: center;
+        justify-items: center;
+        gap: 0.75rem;
+        text-align: center;
+    }
+
+    .not-found-model {
+        display: block;
+        z-index: 0;
+        top: 50%;
+        left: 50%;
+        width: min(94vw, 36rem);
+        height: min(62svh, 30rem);
+        opacity: 0.4;
+    }
+
+    .not-found-code {
+        z-index: 1;
+        grid-row: 1;
+        grid-column: 1;
+        font-size: clamp(10rem, 38vw, 16rem);
+    }
+
+    .not-found-message {
+        z-index: 2;
+        grid-row: 2;
+        grid-column: 1;
+        max-width: 32rem;
+    }
+
+    .not-found-message a {
+        margin-inline: auto;
+    }
+}
+
+@media (max-width: 450px) {
+    .site-header {
+        padding-inline: 0.5rem;
+    }
+
+    .site-header-bar > button img {
+        width: 2.5rem;
+        height: 2.5rem;
+    }
+
+    .site-logo {
+        width: 2.5rem;
+        height: 2.5rem;
+    }
+
+    .left-settings-panel,
+    .right-navigation-panel {
+        width: min(17rem, calc(100vw - 1rem));
+        padding: 1rem;
+    }
+
+    .left-settings-panel > div > button,
+    .right-navigation-panel > div > button {
+        margin-inline: auto;
+    }
+
+    .page-content {
+        padding-top: 6rem;
+        padding-bottom: 2.5rem;
+    }
+
+    .page-title {
+        font-size: 2.35rem;
+    }
+
+    .project-card-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1rem;
+    }
+
+    .project-card-grid article > div:last-child {
+        padding: 1rem;
+    }
+
+    .about-page-container {
+        padding-inline: 1rem;
+    }
+
+    .about-page-content {
+        padding-top: 5.5rem;
+    }
+
+    .about-title {
+        font-size: 2.5rem;
+    }
+
+    .about-section-title {
+        font-size: 2.15rem;
+    }
+
+    .about-body {
+        font-size: 0.95rem;
+        line-height: 1.65;
+    }
+
+    .project-showcase-card {
+        width: min(100%, 22rem);
+    }
+
+    .project-showcase-image {
+        border-radius: 0.15rem;
+    }
+
+    .hero-inner {
+        padding-top: 8rem;
+    }
+
+    .hero-title-grid {
+        gap: 0.65rem;
+    }
+
+    .hero-title-frontend {
+        font-size: clamp(3.1rem, 12vw, 3.5rem);
+    }
+
+    .hero-title-uiux {
+        font-size: clamp(2.85rem, 11vw, 3.25rem);
+    }
+
+    .hero-model {
+        top: 28%;
+        width: 90vw;
+        height: 58%;
+        opacity: 0.32;
+    }
+
+    .hero-model-ready {
+        opacity: 0.32;
+    }
+
+    .plugin-section-inner {
+        padding-block: 3rem;
+    }
+
+    .plugin-content {
+        gap: 1.5rem;
+    }
+
+    .plugin-slogan {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0;
+    }
+
+    .plugin-word,
+    .plugin-word:nth-child(even) {
+        justify-self: start;
+        font-size: clamp(2.75rem, 13vw, 3.25rem);
+        line-height: 1;
+    }
+
+    .plugin-word-offset-1,
+    .plugin-word-offset-2 {
+        margin-left: 1.25rem;
+    }
+
+    .plugin-art {
+        min-height: 11rem;
+        border-radius: 1rem;
+    }
+
+    .plugin-art span {
+        font-size: 3.25rem;
+    }
+
+    .stack-container > div {
+        padding-block: 2.75rem;
+    }
+
+    .stack-container h2 {
+        font-size: 1.9rem;
+    }
+
+    .site-footer-container {
+        padding-inline: 1rem;
+    }
+
+    .site-footer-brand {
+        font-size: 1.5rem;
+    }
+
+    .site-footer-nav {
+        gap: 0.75rem;
+    }
+
+    .not-found-page {
+        padding-inline: 1rem;
+    }
+
+    .not-found-code {
+        font-size: clamp(8.5rem, 38vw, 10rem);
+    }
+
+    .not-found-model {
+        width: 100vw;
+        height: 55svh;
+        opacity: 0.35;
+    }
+
+    .not-found-message p {
+        font-size: 1.1rem;
+    }
+}

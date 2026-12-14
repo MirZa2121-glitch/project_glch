@@ -1,0 +1,28 @@
+html, body {
+    overflow-x: hidden;
+    overflow-y: auto;
+    scroll-behavior: smooth;
+}
+
+.main {
+    background: #303030;
+    background: radial-gradient(circle, rgb(255, 255, 255) 0%, rgb(132, 132, 132) 100%), no-repeat;
+    box-shadow: 0 10px 100px rgba(0, 0, 0, 0.9);
+}
+
+.art-1 {
+    position: relative;
+}
+
+.art-1::before {
+    content: "";
+    position: absolute;
+    top: calc(100% - 1px);
+    left: 50%;
+    width: 14px;
+    height: 24px;
+    transform: translateX(-50%);
+    background: inherit;
+    border-radius: 0 0 8px 8px;
+    z-index: -1;
+}

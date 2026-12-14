@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@import "./css/font.css";
+@import "./css/responsive.css";
+
+html, body {
+    overflow-x: hidden;
+    overflow-y: auto;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Jura', sans-serif;
+}
+
+.intro {
+    background: #303030;
+    background: radial-gradient(circle, rgb(255, 255, 255) 0%, rgb(132, 132, 132) 100%), no-repeat;
+    box-shadow: 0 10px 100px rgba(0, 0, 0, 0.9);
+}
+
+.not_found {
+    background: #9c9c9c;
+    background: radial-gradient(circle, rgb(255, 255, 255) 0%, rgb(132, 132, 132) 100%), no-repeat; 
+}

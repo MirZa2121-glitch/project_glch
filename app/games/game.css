@@ -1,0 +1,10 @@
+html, body {
+    overflow-x: hidden;
+    overflow-y: auto;
+    scroll-behavior: smooth;
+}
+
+.main {
+    background: #303030;
+    background: radial-gradient(circle, rgb(255, 255, 255) 0%, rgb(132, 132, 132) 100%), no-repeat;
+}
